@@ -14,27 +14,30 @@
 logic-programming/
 ├── lab_1/
 │   ├── README.md
-│   ├── task1.pl
-│   ├── task2.pl
-│   ├── task3.pl
+│   ├── src/
+│   │   ├── task1.pl
+│   │   ├── task2.pl
+│   │   └── task3.pl
 │   └── img/
 │       ├── output_task_1.png
 │       ├── output_task_2.png
 │       └── output_task_3.png
 ├── lab_2/
 │   ├── README.md
-│   ├── task1.pl
-│   ├── task9.pl
-│   ├── task15.pl
+│   ├── src/
+│   │   ├── task1.pl
+│   │   ├── task9.pl
+│   │   └── task15.pl
 │   └── img/
 │       ├── output_task_1.png
 │       ├── output_task_9.png
 │       └── output_task_15.png
 ├── lab_3/
 │   ├── README.md
-│   ├── Set1.lgt
-│   ├── Set1Tests.lgt
-│   ├── Set1TestsLoader.lgt
+│   ├── src/
+│   │   ├── Set1.lgt
+│   │   ├── Set1Tests.lgt
+│   │   └── Set1TestsLoader.lgt
 │   └── img/
 │       ├── output_1.png
 │       ├── output_2.png
